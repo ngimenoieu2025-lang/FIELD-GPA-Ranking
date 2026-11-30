@@ -17,12 +17,12 @@
 \node[hdr] at (6.55,0.35) {Analysis (\S\ref{sec:methodology})};
 \node[hdr] at (12.95,0.35) {Question answered (\S\ref{sec:results})};
 % data
-\node[fdata] (es) at (0,-1.6) {\textbf{Spain} (Ministry, SIIU)\\12,125 field means\\89 universities, 2015--23};
+\node[fdata] (es) at (0,-1.6) {\textbf{Spain} (Ministry, SIIU)\\12,125 field means\\89 universities, 2015-23};
 \node[fdata] (pt) at (0,-4.0) {\textbf{Portugal} (UCI)\\3,703 students, 15 degrees};
 \node[fdata] (us) at (0,-5.25) {\textbf{United States}\\33 universities, 1,845 cells};
 % steps
-\node[fstep] (s1) at (6.55,0)    {Deviations, decomposition, mixed model (eqs.~\ref{eq:deviation}--\ref{eq:mixed})};
-\node[fstep] (s2) at (6.55,-0.8) {Five models: tuned 2018--21, tested 2022--23 (Alg.~\ref{alg:tuning})};
+\node[fstep] (s1) at (6.55,0)    {Deviations, decomposition, mixed model (eqs.~\ref{eq:deviation}-\ref{eq:mixed})};
+\node[fstep] (s2) at (6.55,-0.8) {Five models: tuned 2018-21, tested 2022-23 (Alg.~\ref{alg:tuning})};
 \node[fstep] (s3) at (6.55,-1.6) {Controls for intake, size and dropout};
 \node[fstep] (s4) at (6.55,-2.4) {Top-20\% selection simulation (eq.~\ref{eq:selection})};
 \node[fstep] (s5) at (6.55,-3.2) {Adjusted marks from past deviations (eq.~\ref{eq:adjusted})};
@@ -45,6 +45,6 @@
 % arrows steps -> goals
 \foreach \i in {1,...,7} \draw[arr] (s\i.east) -- (g\i.west);
 \end{tikzpicture}
-\caption{Map of our analysis: datasets on the left feed the methods in the centre, which answer the numbered questions and results subsections on the right. We analysed the datasets separately without linking individual records between countries. Arrows show analytical use, not data linkage; displayed sample counts come from the saved results. Original diagram.}
+\caption{Map of our analysis: each dataset (left) feeds the methods (centre) that answer our questions (right). The datasets are not linked. Original diagram.}
 \label{fig:overview}
 \end{figure*}

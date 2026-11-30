@@ -5,20 +5,20 @@
 % {0.03, 0.1, 0.3} x trees {100, 300, 600}.
 \begin{table*}[t]
 \centering
-\caption{Prediction of a field's deviation from its university-year average, $d_{ufy}$, in grade points. Models are trained on 2015--2021, tuned by expanding-window validation on 2018--2021 (Algorithm~\ref{alg:tuning}; grids in \S\ref{sec:methods-prediction}) and evaluated once on 2022--2023 (2,774 university-field-years, 87 universities). The 95\% intervals come from 1,000 bootstrap resamples of universities. Lower RMSE and MAE are better.}
+\caption{Test error on 2022-2023 for predicting $d_{ufy}$, in grade points (2,774 university-field-years), with 95\% intervals from resampling universities. Lower RMSE and MAE are better.}
 \label{tab:models}
 \footnotesize
 \setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}lllcccc@{}}
 \toprule
 Model & Grid searched & Chosen & Valid.\ RMSE & Test RMSE (95\% CI) & Test MAE & Test $R^2$ \\
- & & & 2018--2021 & 2022--2023 & & \\
+ & & & 2018-2021 & 2022-2023 & & \\
 \midrule
-Baseline (predict 0) & -- & -- & 0.360 & 0.365 (0.348--0.381) & 0.296 & 0.00 \\
-Common field effect & -- & -- & 0.219 & 0.225 (0.211--0.241) & 0.174 & 0.62 \\
-Shrunk university profile & 12 values, 0 to $\infty$ & $k = 0.25$ & 0.116 & 0.138 (0.128--0.149) & 0.103 & 0.86 \\
-Ridge (field, university$\times$field) & 16 values, $10^{-2}$ to $10^{3}$ & $\alpha = 0.22$ & 0.116 & 0.138 (0.129--0.149) & 0.103 & 0.86 \\
-Gradient boosting & 36 (depth, rate, trees) & 8, 0.03, 600 & 0.114 & 0.133 (0.123--0.143) & 0.098 & 0.87 \\
+Baseline (predict 0) & - & - & 0.360 & 0.365 (0.348-0.381) & 0.296 & 0.00 \\
+Common field effect & - & - & 0.219 & 0.225 (0.211-0.241) & 0.174 & 0.62 \\
+Shrunk university profile & 12 values, 0 to $\infty$ & $k = 0.25$ & 0.116 & 0.138 (0.128-0.149) & 0.103 & 0.86 \\
+Ridge (field, university$\times$field) & 16 values, $10^{-2}$ to $10^{3}$ & $\alpha = 0.22$ & 0.116 & 0.138 (0.129-0.149) & 0.103 & 0.86 \\
+Gradient boosting & 36 (depth, rate, trees) & 8, 0.03, 600 & 0.114 & 0.133 (0.123-0.143) & 0.098 & 0.87 \\
 \bottomrule
 \end{tabular}
 \end{table*}
