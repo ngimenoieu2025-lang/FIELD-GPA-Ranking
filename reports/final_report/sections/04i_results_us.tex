@@ -1,15 +1,22 @@
-\subsection{The US Data Show a Similar but Not Conclusive Pattern}
+\subsection{We see a similar, but inconclusive pattern in the US data}
 \label{sec:res-us}
 
-The US results show moderate agreement with the Spanish pattern, although the evidence is not conclusive. Across ten comparable areas, Pearson correlation is $r=0.61$, with a 95\% Fisher-$z$ interval from $-0.03$ to $0.90$. Spearman correlation is also 0.61, and eight areas share the same sign. In Figure~\ref{fig:us}, Education has the highest effect in both countries: $+0.45$ Spanish grade points and $+0.43$ US GPA points. Engineering and Agriculture are below the centred reference in both. Adding area effects to university and year effects raises $R^2$ from 0.28 to 0.77 in the US and from 0.26 to 0.70 in Spain. This describes differences between aggregated cells. With only ten area pairs, the correlation remains uncertain: its interval includes zero, so the apparent agreement should be treated cautiously.
+We find a moderate agreement between Spanish pattern and US data, but no conclusive evidence. Over 10 similar areas, the Pearson correlation is $r=0.61$, with a 95\% Fisher-$z$ interval $[-0.03, 0.90]$; the Spearman correlation is 0.61. The same sign for 8 areas.
+
+Note that Education is most influential in both countries (here: +0.45 Spanish g.p. and +0.43 US GPA g.p.). In both countries, Engineering and Agriculture are under centered reference. From 0.28 to 0.77 $R^2$ for US (from 0.26 to 0.70 for Spain) if we add area effects to university and year effects. Differences between aggregated cells. Only 10 pairs of areas -so you don't know much about correlation (zero in interval). So be cautious on apparent agreement.
+
+Figure~\ref{fig:us}. Education is most influential in both (here: +0.45 g.p. Spanish. and +0.43 US GPA g.p.). In both: Engineering and Agriculture are under centered reference.
+From 0.28 to 0.77 $R^2$ (US) and 0.26 to 0.70 (Spain) if add area effects to university and year effects. Difference between aggregated cells.
 
 \begin{figure}[t]
-  \centering
-  \includegraphics[width=0.92\linewidth]{fig5_us_spain}
-  \caption{Fixed-effect estimates for ten common areas: Spanish graduate averages (5--10 scale) against US section GPAs (A+ = 4.3 conversion). Bars show 95\% intervals clustered by university. Pearson $r=0.61$ (95\% interval $-0.03$ to $0.90$); eight signs agree. Compare signs and ordering, not absolute magnitudes. Original figure; SIIU and Jeong et al.\ (``Course Grades'').}
-  \label{fig:us}
+\centering
+\includegraphics[width=0.92\linewidth]{fig5_us_spain}
+\caption{Fixed effects estimates for 10 common areas. Spanish grads (avg 5--10 scale) v/s US section GPA (A+ 4.3 convert). 95\% (clumped by university) bars. Pearson r=0.61 (95\% interval: -0.03 to 0.90). Same sign in 8 cases. Compare signs. Order. Not absolute magnitudes. Original fig. SIIU and Jeong et al. ('Course Grades').}
+\label{fig:us}
 \end{figure}
 
-The countries do not agree in every area. Humanities and languages is above the reference in Spain ($+0.22$) but below it in the US ($-0.08$). Sports, tourism and services also changes sign, from $-0.01$ to $+0.11$, although both estimates are small. Science, mathematics and computing is close to the reference in Spain ($-0.03$) and further below it in the US ($-0.36$). These differences may partly reflect what the records measure. US departmental grades include introductory courses taken by students from other degrees, while the Spanish data describe graduates' final averages. Grouping subjects into broad areas can also hide differences within them, so we should not read every disagreement as evidence of a different grading policy.
+Not everywhere. Above the ref in Spain ($+0.22$) but below in the US($-0.08$) in humandities/languages. Also sign change from $-0.01$ to $+0.11$ in sport/tourism/services (very small estimates in both cases). Near to ref in spain ($-0.03$) but even more below in US ($-0.36$) in Science/Math/Computing. Maybe part of it is explained by the type of records used: departmental grades in the US include intro courses (taken by students of other degrees) or Spanish data is about final averages for graduates. Aggregation of subjects by big areas could hide diversity among subjects and one shouldn't look at every disagreement as evidence of different grading policy.
 
-The main result changes little across our checks. Pearson correlation is 0.62 with equal section weights across all 33 institutions, 0.61 when A+ is capped at 4.0, and 0.63 using common years. Each check keeps eight matching signs; capped-grade Spearman correlation is 0.70. Leaving out each US university keeps Pearson correlation between 0.60 and 0.63. This suggests that one institution does not drive the result, but it does not remove the uncertainty. The sensitivity runs use conventional coefficient errors, whereas Figure~\ref{fig:us} uses university-clustered intervals. The small number of areas and different grade definitions remain limitations.
+Our results are generally similar for different tests. When all 33 institutions have the same weights in the section, the Pearson correlation is 0.62. When the A+ is capped at 4.0, it is 0.61. When common years are used, it is 0.63. For all these tests we preserve 8 matching signs.
+
+The Spearman correlation, when considering capped grade, is 0.70. We can see how much the result does not depend on a single institution by dropping each one of US universities. The Pearson correlation is between 0.60 and 0.63 in this case. But this still leaves some uncertainty. Our sensitivity tests use conventional coefficient errors while we use university-clustered intervals in Figure~\ref{fig:us}. And the number of areas is small. And we have different definitions of grades.
